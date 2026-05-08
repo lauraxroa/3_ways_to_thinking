@@ -1,0 +1,11 @@
+<section class="trust">
+  @for (item of items; track item.label) {
+    <div class="trust-item">
+      <div class="icn" [innerHTML]="item.icon"></div>
+      <div class="trust-text">
+        <strong>{{ item.strong }}</strong>
+        {{ item.label }}
+      </div>
+    </div>
+  }
+</section>

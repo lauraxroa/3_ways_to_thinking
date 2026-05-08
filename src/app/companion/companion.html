@@ -1,0 +1,14 @@
+<section class="companion">
+  <div class="companion-card">
+    <h3>Te acompañamos en <em>cada momento de tu vida</em></h3>
+    <div class="companion-grid">
+      @for (item of items; track item.title) {
+        <div class="companion-item">
+          <div class="companion-icon" [innerHTML]="item.icon"></div>
+          <div class="ttl">{{ item.title }}</div>
+          <div class="sub">{{ item.sub }}</div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
